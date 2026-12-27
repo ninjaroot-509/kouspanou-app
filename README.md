@@ -1,3 +1,9 @@
+# Kouspanou
+
+This app uses Expo SDK 44. The dependency versions in `package.json` follow the committed npm lockfile. Use `npm ci` from the project root, then `npm start` with a compatible Expo environment. CI checks dependency installation only. Verify navigation and native modules on a test device before release.
+
+## Original template notes
+
 # Sample Snack app
 
 Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
